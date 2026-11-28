@@ -51,12 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - November 27, 2026
+### Tech update - November 28, 2026
 
-**US Air Force's cloud computing platform hacked**
+**Google's DeepCrossAttention achieves comparable model quality up to 3x faster**
 
-Read more: https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163
-Score: 156 points on Hacker News
+Read more: https://research.google/blog/supercharging-transformer-residual-connections/
+Score: 502 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
