@@ -51,12 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - November 28, 2026
+### Tech update - November 29, 2026
 
-**Google's DeepCrossAttention achieves comparable model quality up to 3x faster**
+**'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail**
 
-Read more: https://research.google/blog/supercharging-transformer-residual-connections/
-Score: 502 points on Hacker News
+Read more: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail
+Score: 340 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
