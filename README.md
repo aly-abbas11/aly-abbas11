@@ -51,12 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - November 29, 2026
+### Tech update - November 30, 2026
 
-**'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail**
+**I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)**
 
-Read more: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail
-Score: 340 points on Hacker News
+An LLM writes 97% of a language model
+
+Read more: https://weights-as-code.pages.dev/
+Score: 392 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
