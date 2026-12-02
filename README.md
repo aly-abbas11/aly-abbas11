@@ -51,14 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - November 30, 2026
+### Tech update - December 02, 2026
 
-**I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)**
+**Advent of Code 2026**
 
-An LLM writes 97% of a language model
-
-Read more: https://weights-as-code.pages.dev/
-Score: 392 points on Hacker News
+Read more: https://adventofcode.com/
+Score: 367 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
