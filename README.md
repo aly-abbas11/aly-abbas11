@@ -51,12 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 02, 2026
+### Tech update - December 03, 2026
 
-**Advent of Code 2026**
+**The end of freelance web development**
 
-Read more: https://adventofcode.com/
-Score: 367 points on Hacker News
+Read more: https://marcarea.com/weblog/2026/11/04/ai-and-me
+Score: 453 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
