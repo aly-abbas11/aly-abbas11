@@ -51,12 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 03, 2026
+### Tech update - December 04, 2026
 
-**The end of freelance web development**
+**I quit big tech to build with AI**
 
-Read more: https://marcarea.com/weblog/2026/11/04/ai-and-me
-Score: 453 points on Hacker News
+I Quit My Big Tech Job to Build with AI. Here's What I Learned.
+
+Read more: https://drawsolve.com/blog/building-with-ai
+Score: 713 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
