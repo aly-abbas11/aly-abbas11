@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 04, 2026
+### Tech update - December 05, 2026
 
-**I quit big tech to build with AI**
+**Claude still falls for old jailbreak exploits**
 
-I Quit My Big Tech Job to Build with AI. Here's What I Learned.
+The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot
 
-Read more: https://drawsolve.com/blog/building-with-ai
-Score: 713 points on Hacker News
+Read more: https://spectrum.ieee.org/anthropic-ipo-security
+Score: 386 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
