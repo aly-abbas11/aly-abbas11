@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 05, 2026
+### Tech update - December 06, 2026
 
-**Claude still falls for old jailbreak exploits**
+**DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166**
 
-The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot
+Dozens of domains using trivially weak DKIM keys
 
-Read more: https://spectrum.ieee.org/anthropic-ipo-security
-Score: 386 points on Hacker News
+Read more: https://dreamstation.systems/personal/dkimdebian.html
+Score: 228 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
