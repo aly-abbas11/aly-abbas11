@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 06, 2026
+### Tech update - December 07, 2026
 
-**DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166**
+**So all software is free as in money now?**
 
-Dozens of domains using trivially weak DKIM keys
+A few weeks ago I was up late in my kitchen. I've always been a bad sleeper, starting from when I was 10 and would spend whole nights reading books and watching the clock slowly wind it way to when I had to get up and...
 
-Read more: https://dreamstation.systems/personal/dkimdebian.html
-Score: 228 points on Hacker News
+Read more: https://matduggan.com/so-all-software-is-free-as-in-money-now/
+Score: 325 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
