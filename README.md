@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 07, 2026
+### Tech update - December 08, 2026
 
-**So all software is free as in money now?**
+**Finding a zero-day RCE in Zoom's custom video codec**
 
-A few weeks ago I was up late in my kitchen. I've always been a bad sleeper, starting from when I was 10 and would spend whole nights reading books and watching the clock slowly wind it way to when I had to get up and...
+How I found a still-unpatched buffer overflow in Zoom's in-house H.264 video decoder, and how Zoom closed the report as Informative.
 
-Read more: https://matduggan.com/so-all-software-is-free-as-in-money-now/
-Score: 325 points on Hacker News
+Read more: https://mrbruh.com/zoom/
+Score: 304 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
