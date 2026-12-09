@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 08, 2026
+### Tech update - December 09, 2026
 
-**Finding a zero-day RCE in Zoom's custom video codec**
+**Anneal – Formal verification for Rust programs in Lean 4**
 
-How I found a still-unpatched buffer overflow in Zoom's in-house H.264 video decoder, and how Zoom closed the report as Informative.
+Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.
 
-Read more: https://mrbruh.com/zoom/
-Score: 304 points on Hacker News
+Read more: https://github.com/google/anneal
+Score: 704 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
