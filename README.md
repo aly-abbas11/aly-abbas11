@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 09, 2026
+### Tech update - December 10, 2026
 
-**Anneal – Formal verification for Rust programs in Lean 4**
+**Vevo Is Ending Operations, but the Music Videos Will Remain**
 
-Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.
+Vevo will end its operations before spring 2027.
 
-Read more: https://github.com/google/anneal
-Score: 704 points on Hacker News
+Read more: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
+Score: 243 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
