@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 10, 2026
+### Tech update - December 11, 2026
 
-**Vevo Is Ending Operations, but the Music Videos Will Remain**
+**OpenFace – A permanent archive for open-source AI models**
 
-Vevo will end its operations before spring 2027.
+Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.
 
-Read more: https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/
-Score: 243 points on Hacker News
+Read more: https://openface.co/
+Score: 831 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
