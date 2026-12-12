@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 11, 2026
+### Tech update - December 12, 2026
 
-**OpenFace – A permanent archive for open-source AI models**
+**TableTop-Beamer: Atmospheric projection mapping for tabletop board games**
 
-Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.
+Atmospheric projection mapping for tabletop board games. - McFredward/TableTop-Beamer
 
-Read more: https://openface.co/
-Score: 831 points on Hacker News
+Read more: https://github.com/McFredward/TableTop-Beamer
+Score: 198 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
