@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 12, 2026
+### Tech update - December 13, 2026
 
-**TableTop-Beamer: Atmospheric projection mapping for tabletop board games**
+**AI is writing the equivalent of the public internet every 15 days**
 
-Atmospheric projection mapping for tabletop board games. - McFredward/TableTop-Beamer
+We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains...
 
-Read more: https://github.com/McFredward/TableTop-Beamer
-Score: 198 points on Hacker News
+Read more: https://www.sid.ai/research/llm-output-vs-human-text
+Score: 173 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
