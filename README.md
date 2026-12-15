@@ -51,14 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 13, 2026
+### Tech update - December 15, 2026
 
-**AI is writing the equivalent of the public internet every 15 days**
+**How AI is impacting Math 55 at Harvard**
 
-We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains...
-
-Read more: https://www.sid.ai/research/llm-output-vs-human-text
-Score: 173 points on Hacker News
+Read more: https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa
+Score: 83 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
