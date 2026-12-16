@@ -51,12 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 15, 2026
+### Tech update - December 16, 2026
 
-**How AI is impacting Math 55 at Harvard**
+**Go Contributions in the LLM Era**
 
-Read more: https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa
-Score: 83 points on Hacker News
+Expectations of and policy for LLM-generated contributions to Go.
+
+Read more: https://go.dev/blog/llm-era
+Score: 331 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
