@@ -53,12 +53,12 @@
 <!-- TECH_UPDATE_START -->
 ### Tech update - December 16, 2026
 
-**Go Contributions in the LLM Era**
+**Micron and Apple expand partnership with American-made memory**
 
-Expectations of and policy for LLM-generated contributions to Go.
+Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
 
-Read more: https://go.dev/blog/llm-era
-Score: 331 points on Hacker News
+Read more: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
+Score: 175 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
