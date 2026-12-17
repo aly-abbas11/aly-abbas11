@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 16, 2026
+### Tech update - December 17, 2026
 
-**Micron and Apple expand partnership with American-made memory**
+**Tapping Don't Allow did not stop an app from accessing camera in iOS**
 
-Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.
+An app the user had refused the camera got live camera frames anyway. It sent the sourceToken of a camera source made for Apple
 
-Read more: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/
-Score: 175 points on Hacker News
+Read more: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
+Score: 499 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
