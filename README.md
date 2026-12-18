@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 17, 2026
+### Tech update - December 18, 2026
 
-**Tapping Don't Allow did not stop an app from accessing camera in iOS**
+**UK House of Lords to be scrapped in Burnham's 10-year plan**
 
-An app the user had refused the camera got live camera frames anyway. It sent the sourceToken of a camera source made for Apple
+Speaking to the BBC about his 10-year plan, the PM says he can't wave a "magic wand" to bring the cost-of-living crisis to an end.
 
-Read more: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/
-Score: 499 points on Hacker News
+Read more: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt
+Score: 396 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
