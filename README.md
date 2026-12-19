@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 18, 2026
+### Tech update - December 19, 2026
 
-**UK House of Lords to be scrapped in Burnham's 10-year plan**
+**GTA VI Now Playable at 30 FPS on Linux**
 
-Speaking to the BBC about his 10-year plan, the PM says he can't wave a "magic wand" to bring the cost-of-living crisis to an end.
+Every serious recompilation and emulation effort, scored on one ladder. Updated every 3 hours.
 
-Read more: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt
-Score: 396 points on Hacker News
+Read more: https://portwatch-vi.xyz/
+Score: 481 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
