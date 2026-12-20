@@ -51,14 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 19, 2026
+### Tech update - December 20, 2026
 
-**GTA VI Now Playable at 30 FPS on Linux**
+**Don't pay Claude API rates**
 
-Every serious recompilation and emulation effort, scored on one ladder. Updated every 3 hours.
-
-Read more: https://portwatch-vi.xyz/
-Score: 481 points on Hacker News
+Read more: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
+Score: 812 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
