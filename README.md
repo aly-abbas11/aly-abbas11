@@ -51,12 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 20, 2026
+### Tech update - December 21, 2026
 
-**Don't pay Claude API rates**
+**Working on Servo and improving the web platform for everyone**
 
-Read more: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html
-Score: 812 points on Hacker News
+A brief story about how a performance investigation in Servo led to a change on the HTML spec.
+
+Read more: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
+Score: 246 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
