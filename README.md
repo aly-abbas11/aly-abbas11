@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 21, 2026
+### Tech update - December 22, 2026
 
-**Working on Servo and improving the web platform for everyone**
+**Show HN: Free EU stock prices API thanks to EU reg. MiFID II**
 
-A brief story about how a performance investigation in Servo led to a change on the HTML spec.
+Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we cover and served as plain JSON. Not only shares: ETFs, bonds, warrants, options and futures too. No exchange...
 
-Read more: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/
-Score: 246 points on Hacker News
+Read more: https://sparcero.com/apis/eu-uk-exchanges/
+Score: 249 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
