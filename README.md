@@ -51,14 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 22, 2026
+### Tech update - December 23, 2026
 
-**Show HN: Free EU stock prices API thanks to EU reg. MiFID II**
+**Cloudflare's Responsible AI page stops saying they don't train LLMs on your data**
 
-Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we cover and served as plain JSON. Not only shares: ETFs, bonds, warrants, options and futures too. No exchange...
-
-Read more: https://sparcero.com/apis/eu-uk-exchanges/
-Score: 249 points on Hacker News
+Read more: https://news.ycombinator.com/item?id=51016411
+Score: 631 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
