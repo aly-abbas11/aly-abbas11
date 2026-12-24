@@ -51,12 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 23, 2026
+### Tech update - December 24, 2026
 
-**Cloudflare's Responsible AI page stops saying they don't train LLMs on your data**
+**We are entering the software singularity**
 
-Read more: https://news.ycombinator.com/item?id=51016411
-Score: 631 points on Hacker News
+In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the...
+
+Read more: https://borischerny.com/ai/2026/12/21/software-singularity.html
+Score: 780 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
