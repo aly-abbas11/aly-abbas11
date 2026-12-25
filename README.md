@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 24, 2026
+### Tech update - December 25, 2026
 
-**We are entering the software singularity**
+**The IBM mainframe: How it runs and why it survives (2023)**
 
-In 1948, the era of software began. Starting with machine code, we began to program by loading virtual instructions into a computer’s memory rather than using physical punch cards and switches as we had done in the...
+In this deep-dive explainer, we look at a big-business mainstay.
 
-Read more: https://borischerny.com/ai/2026/12/21/software-singularity.html
-Score: 780 points on Hacker News
+Read more: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/
+Score: 203 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
