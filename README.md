@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 25, 2026
+### Tech update - December 26, 2026
 
-**The IBM mainframe: How it runs and why it survives (2023)**
+**Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows**
 
-In this deep-dive explainer, we look at a big-business mainstay.
+Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows. - daedlock/hyperbox
 
-Read more: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/
-Score: 203 points on Hacker News
+Read more: https://github.com/daedlock/hyperbox
+Score: 195 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
