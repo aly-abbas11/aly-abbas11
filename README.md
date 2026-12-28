@@ -51,14 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 27, 2026
+### Tech update - December 28, 2026
 
-**Proxmox VE flaw lets container console users run commands as root on the host**
+**University of Arizona Systems Down After Cybersecurity Incident**
 
-spiceterm 3.4.3 fixes a Proxmox VE console flaw that lets a user with access to one container run commands as root on the host. See what we reproduced, what the fix changes, and how to find, patch and hunt for it."...
-
-Read more: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root
-Score: 207 points on Hacker News
+Read more: https://it.arizona.edu/incident
+Score: 182 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
