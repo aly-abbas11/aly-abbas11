@@ -51,12 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 28, 2026
+### Tech update - December 29, 2026
 
-**University of Arizona Systems Down After Cybersecurity Incident**
+**What will enter the public domain in 2027?**
 
-Read more: https://it.arizona.edu/incident
-Score: 182 points on Hacker News
+At the start of each year, on January 1st, a new crop of works enter the public domain. Find our highlights of what lies in store for 2027 here.
+
+Read more: https://publicdomainreview.org/features/entering-the-public-domain/2027/
+Score: 537 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
