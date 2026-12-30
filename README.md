@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 29, 2026
+### Tech update - December 30, 2026
 
-**What will enter the public domain in 2027?**
+**The next wave of software innovation will come from removing layers**
 
-At the start of each year, on January 1st, a new crop of works enter the public domain. Find our highlights of what lies in store for 2027 here.
+In this article, I argue that the next wave of software innovation will come from removing layers of abstraction rather than adding new ones, which goes against the historical precedent.
 
-Read more: https://publicdomainreview.org/features/entering-the-public-domain/2027/
-Score: 537 points on Hacker News
+Read more: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
+Score: 332 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
