@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 30, 2026
+### Tech update - December 31, 2026
 
-**The next wave of software innovation will come from removing layers**
+**How LLMs work, an intuitive and visual guide**
 
-In this article, I argue that the next wave of software innovation will come from removing layers of abstraction rather than adding new ones, which goes against the historical precedent.
+How would you write a program that completes “The capital of France is”? Try sampling one token at a time.
 
-Read more: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers
-Score: 332 points on Hacker News
+Read more: https://www.jonathanlhuang.com/llms/
+Score: 1088 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
