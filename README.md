@@ -51,14 +51,14 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - December 31, 2026
+### Tech update - January 01, 2027
 
-**How LLMs work, an intuitive and visual guide**
+**Nice Plaintext Formats**
 
-How would you write a program that completes “The capital of France is”? Try sampling one token at a time.
+While I certainly am not a plaintext-only person, I do enjoy some plaintext formats!
 
-Read more: https://www.jonathanlhuang.com/llms/
-Score: 1088 points on Hacker News
+Read more: https://aartaka.me/plaintext-formats.html
+Score: 157 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
