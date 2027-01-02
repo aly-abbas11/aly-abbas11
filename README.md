@@ -51,14 +51,12 @@
 <div align="center">
 
 <!-- TECH_UPDATE_START -->
-### Tech update - January 01, 2027
+### Tech update - January 02, 2027
 
-**Nice Plaintext Formats**
+**The frustrations of Show HN in the AI age**
 
-While I certainly am not a plaintext-only person, I do enjoy some plaintext formats!
-
-Read more: https://aartaka.me/plaintext-formats.html
-Score: 157 points on Hacker News
+Read more: https://timjansen.id/p/feed/post/21
+Score: 415 points on Hacker News
 <!-- TECH_UPDATE_END -->
 
 <br/>
